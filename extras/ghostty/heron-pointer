@@ -1,0 +1,24 @@
+# Heron Pointer, standalone Ghostty theme
+background = #E4E7E3
+foreground = #1E2A36
+cursor-color = #A6261E
+cursor-text = #EFF1ED
+selection-background = #BCD0DC
+selection-foreground = #172330
+split-divider-color = #9DB0BA
+palette = 0=#26323E
+palette = 1=#A6261E
+palette = 2=#1B4B15
+palette = 3=#654703
+palette = 4=#345E94
+palette = 5=#5E327D
+palette = 6=#025A5D
+palette = 7=#CBD7D9
+palette = 8=#5A5E62
+palette = 9=#CB4738
+palette = 10=#335F29
+palette = 11=#7F6126
+palette = 12=#4D75AE
+palette = 13=#693F8D
+palette = 14=#387D80
+palette = 15=#EFF1ED

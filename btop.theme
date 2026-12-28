@@ -1,0 +1,97 @@
+# Heron Pointer (鐵指望鷺) - btop Light Theme
+# Pale morning sky canvas, slate-navy ink, rusty red armor accent,
+# and darkened botanical and sky tones from colors.toml.
+
+# Main background
+theme[main_bg]="#E4E7E3"
+
+# Main text color
+theme[main_fg]="#1E2A36"
+
+# Title color for boxes
+theme[title]="#1E2A36"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#A6261E"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#BCD0DC"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#172330"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#5A5E62"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#3E4C58"
+
+# Background color of the percentage meters
+theme[meter_bg]="#D7DCD9"
+
+# Misc colors for processes box
+theme[proc_misc]="#025A5D"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#A6261E"
+theme[mem_box]="#1B4B15"
+theme[net_box]="#025A5D"
+theme[proc_box]="#5E327D"
+
+# Box divider line and small boxes line color
+theme[div_line]="#9DB0BA"
+
+# Temperature graph color (Green -> Yellow -> Red)
+theme[temp_start]="#1B4B15"
+theme[temp_mid]="#654703"
+theme[temp_end]="#A6261E"
+
+# CPU graph colors (Cyan -> Blue -> Red)
+theme[cpu_start]="#025A5D"
+theme[cpu_mid]="#345E94"
+theme[cpu_end]="#A6261E"
+
+# Mem/Disk free meter
+theme[free_start]="#1B4B15"
+theme[free_mid]="#025A5D"
+theme[free_end]="#345E94"
+
+# Mem/Disk cached meter
+theme[cached_start]="#4D75AE"
+theme[cached_mid]="#345E94"
+theme[cached_end]="#5E327D"
+
+# Mem/Disk available meter
+theme[available_start]="#335F29"
+theme[available_mid]="#387D80"
+theme[available_end]="#4D75AE"
+
+# Mem/Disk used meter
+theme[used_start]="#654703"
+theme[used_mid]="#8F4318"
+theme[used_end]="#A6261E"
+
+# Download graph colors
+theme[download_start]="#025A5D"
+theme[download_mid]="#345E94"
+theme[download_end]="#5E327D"
+
+# Upload graph colors
+theme[upload_start]="#1B4B15"
+theme[upload_mid]="#654703"
+theme[upload_end]="#8F4318"
+
+# Process box color gradient
+theme[process_start]="#025A5D"
+theme[process_mid]="#345E94"
+theme[process_end]="#A6261E"
+
+# Graph gradient colors
+theme[gradient_color_0]="#E4E7E3"
+theme[gradient_color_1]="#D7DCD9"
+theme[gradient_color_2]="#C8CFCC"
+theme[gradient_color_3]="#5A5E62"
+theme[gradient_color_4]="#3E4C58"
+theme[gradient_color_5]="#1E2A36"
+theme[gradient_color_6]="#345E94"
+theme[gradient_color_7]="#A6261E"

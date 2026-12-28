@@ -1,0 +1,42 @@
+# Heron Pointer / 鐵指望鷺
+# Light theme for Omarchy 4.6
+# Red armor accent on morning sky
+mode = "light"
+
+accent = "#A6261E"
+selection = "#BCD0DC"
+selection_foreground = "#172330"
+muted = "#5A5E62"
+
+hyprland_active_border = "rgba(A6261Eee) rgba(345E94ee) 45deg"
+hyprland_inactive_border = "rgba(9DB0BAcc)"
+
+background = "#E4E7E3"
+dark_background = "#D7DCD9"
+darker_background = "#C8CFCC"
+lighter_background = "#EFF1ED"
+
+foreground = "#1E2A36"
+dark_foreground = "#5A5E62"
+light_foreground = "#3E4C58"
+bright_foreground = "#192430"
+
+red = "#A6261E"
+yellow = "#654703"
+orange = "#8F4318"
+green = "#1B4B15"
+cyan = "#025A5D"
+blue = "#345E94"
+magenta = "#5E327D"
+brown = "#6E4630"
+
+bright_red = "#CB4738"
+bright_yellow = "#7F6126"
+bright_green = "#335F29"
+bright_cyan = "#387D80"
+bright_blue = "#4D75AE"
+bright_magenta = "#693F8D"
+
+icon_mark = "#A6261E"
+splash_accent = "#A6261E"
+splash_foreground = "#1E2A36"
