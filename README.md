@@ -4,6 +4,8 @@
 
 Heron Pointer is a light theme for [Omarchy](https://omarchy.org/) Linux 4.6. It takes its red accent from a rusty robot hand and its window color from a pale watercolor sky. It includes a standalone [Ghostty](https://ghostty.org/) theme, a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout, and a short zoom intro.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/heron-pointer)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-A6261E?style=flat-square&labelColor=1E2A36)](https://omarchy.org/)
 [![Light Mode](https://img.shields.io/badge/Mode-Light-345E94?style=flat-square&labelColor=1E2A36)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-1B4B15?style=flat-square&labelColor=1E2A36)](#color-palette)
