@@ -2,7 +2,7 @@
 
 # Heron Pointer — 鐵指望鷺
 
-Heron Pointer is a light theme for [Omarchy](https://omarchy.org/) Linux 4.6. It takes its red accent from a rusty robot hand and its window color from a pale watercolor sky. It includes a standalone [Ghostty](https://ghostty.org/) theme, a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout, and a short zoom intro.
+Heron Pointer is a light theme for [Omarchy](https://omarchy.org/) Linux 4.6. It takes its red accent from a rusty robot hand and its window color from a pale watercolor sky. It includes a standalone [Ghostty](https://ghostty.org/) theme, a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout, and two 4K videos: an intro that paints the wallpaper in watercolor, and an animated loop.
 
 [![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/heron-pointer)
 
@@ -11,7 +11,7 @@ Heron Pointer is a light theme for [Omarchy](https://omarchy.org/) Linux 4.6. It
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-1B4B15?style=flat-square&labelColor=1E2A36)](#color-palette)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-025A5D?style=flat-square&labelColor=1E2A36)](#ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Extra-5E327D?style=flat-square&labelColor=1E2A36)](#fastfetch-layout)
-[![Zoom Intro](https://img.shields.io/badge/Intro-60%20fps%20Zoom-8F4318?style=flat-square&labelColor=1E2A36)](#zoom-intro)
+[![4K Intro and Loop](https://img.shields.io/badge/Wallpaper-4K%20Intro%20%26%20Loop-8F4318?style=flat-square&labelColor=1E2A36)](#watercolor-intro-and-animated-loop)
 [![MIT License](https://img.shields.io/badge/License-MIT-5A5E62?style=flat-square&labelColor=1E2A36)](LICENSE)
 
 </div>
@@ -32,11 +32,37 @@ Then a Malayan night heron landed on the finger. People in Taipei know this bird
 |---|---|
 | ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
 
-### Zoom intro
+### Watercolor intro and animated loop
 
-This theme pairs `backgrounds/01-heron-pointer.jpeg` (3840x2160) with `backgrounds/intros/01-heron-pointer.mp4` (2560x1440, 60 fps, 5 seconds, bt709, no audio). The clip starts at 1.12x zoom on the heron and the pointing finger, then eases out to 1.00x with a cubic curve. The last frame matches the still wallpaper so the handover has no jump.
+On login or a theme switch, Omarchy plays `backgrounds/intros/01-heron-pointer.mp4` (3840x2160, 24 fps, 8 seconds, bt709, no audio, 7.2 MB). The video starts with an empty sheet of paper. Blue washes spread over the sky, and clouds appear. Black ink draws the robot hand, and red paint fills it. Then the heron grows from its feet to its crest, first in ink and then in color. Its eye comes last. This follows the Chinese saying 畫龍點睛: a painter adds the eyes to a dragon, and the dragon comes alive.
 
-![Heron Pointer zoom intro preview](screenshots/zoom-preview.webp)
+Then `backgrounds/loops/01-heron-pointer.mp4` plays without end (3840x2160, 24 fps, 8 seconds, bt709, no audio, 6.3 MB). The heron blinks, bows its head, and taps the robot finger once with its beak. Then it stands up again, and a breeze lifts its crest. Pale washes drift past the low clouds, and the morning glory sways. The sky behind your windows stays calm. You can [turn the animated wallpaper off or on](#disable-or-enable-the-animated-wallpaper) with one command.
+
+Google Veo 3.1 made the movement of the heron, the ink strokes of the hand, and the order in which the paint appears. A script does the rest with the original 4K wallpaper.
+
+| 4K watercolor intro (plays once) | 4K animated loop (plays continuously) |
+|---|---|
+| <img src="screenshots/intro-preview.webp" width="400" alt="Heron Pointer 4K watercolor intro preview"> | <img src="screenshots/loop-preview.webp" width="400" alt="Heron Pointer 4K animated loop preview"> |
+
+#### Disable or enable the animated wallpaper
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a GeForce RTX 2080 Ti desktop, the card drew about 90 W with a loop and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ### Palette card
 
@@ -52,7 +78,7 @@ The palette darkens four semantic colors from the picture so text stays readable
 
 Body text reaches 11.70:1 on the canvas, which passes WCAG 2.1 AAA without harsh shimmer. Selected text reaches 10.00:1 on its sky-blue selection wash (1.28:1 against the canvas). All six normal ANSI colors pass AA at 5.30:1 or higher, with a 51.7 degree minimum OKLCH hue gap. Bright ANSI colors reach 3.74:1 or higher.
 
-In full-strength Machado 2009 deuteranopia simulation, all six normal ANSI colors stay at least 6.48 apart (OKLab distance x 100). Bright ANSI colors stay at least 7.48 apart, and every normal ANSI color stays at least 6.13 from muted ink. On the top bar (`#D7DCD9`), foreground text reaches 10.51:1, the red accent reaches 5.19:1, and muted icons reach 4.71:1.
+In full-strength Machado 2009 deuteranopia simulation, all six normal ANSI colors stay at least 6.48 apart (OKLab distance x 100). Bright ANSI colors stay at least 7.48 apart, and every normal ANSI color stays at least 6.13 from muted ink. In protanopia, red and green are hard to tell apart (1.2). If you have protanopia, do not rely on these two colors alone, for example in a Git diff. On the top bar (`#D7DCD9`), foreground text reaches 10.51:1, the red accent reaches 5.19:1, and muted icons reach 4.71:1.
 
 ### Surfaces, ink, and borders
 
@@ -98,7 +124,7 @@ In full-strength Machado 2009 deuteranopia simulation, all six normal ANSI color
 
 ## What this theme includes
 
-A Marketplace install copies only the core files: `colors.toml`, `light.mode`, `backgrounds/`, `backgrounds/intros/`, `preview.png`, `README.md`, and `LICENSE`. Heron Pointer works completely from those core files. Omarchy generates every app config from `colors.toml`, and this repository contains no executable root configs and no scripts.
+A Marketplace install copies only the core files: `colors.toml`, `light.mode`, `backgrounds/`, `backgrounds/intros/`, `backgrounds/loops/`, `preview.png`, `README.md`, and `LICENSE`. Heron Pointer works completely from those core files. Omarchy generates every app config from `colors.toml`, and this repository contains no executable root configs and no scripts.
 
 A direct Git install or clone also includes the color-only configs (`shell.toml`, `btop.theme`, `chromium.theme`) and the data-only `extras/` folder. All helper scripts and theme-set hooks live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras). Those scripts download any missing extra files from GitHub when you install from the Marketplace.
 
@@ -110,11 +136,12 @@ A direct Git install or clone also includes the color-only configs (`shell.toml`
 | `btop.theme` | Matching red, blue, teal, green, and ochre gradients for btop |
 | `chromium.theme` | Browser frame color (`215,220,217`) matching `dark_background` |
 | `backgrounds/01-heron-pointer.jpeg` | Morning sky and pointing robot hand wallpaper, 3840x2160 |
-| `backgrounds/intros/01-heron-pointer.mp4` | Settle-mode zoom intro, 2560x1440, 60 fps, 5 seconds, bt709, no audio |
+| `backgrounds/intros/01-heron-pointer.mp4` | Watercolor intro, 3840x2160, 24 fps, 8 seconds, bt709, no audio, 7.2 MB |
+| `backgrounds/loops/01-heron-pointer.mp4` | Animated loop, 3840x2160, 24 fps, 8 seconds, bt709, no audio, 6.3 MB |
 | `preview.png` | Desktop hero preview for Omarchy Marketplace |
 | `extras/ghostty/heron-pointer` | Standalone Ghostty 16-color theme with 1:1 parity to `colors.toml` |
 | `extras/fastfetch/` | Full and compact 36x32 pixel-art Fastfetch layouts (data files only) |
-| `screenshots/` | Desktop hero, coding, tiled workflow, zoom WebP preview, and palette card |
+| `screenshots/` | Desktop hero, coding, tiled workflow, intro and loop WebP previews, and palette card |
 
 ## Install
 
@@ -175,15 +202,15 @@ For smaller terminals (61 columns by 18 rows), add `--compact`:
 
 The script saves your existing layout as `default.jsonc` and restores it when you switch to another theme.
 
-#### Zoom intro
+#### Intro
 
-Omarchy plays `backgrounds/intros/01-heron-pointer.mp4` on login and theme switches. You do not need an install step. To render another size, such as 4K, run:
+Omarchy plays `backgrounds/intros/01-heron-pointer.mp4` on login and theme switches. You do not need an install step. To disable all Omarchy intros, run `omarchy theme bg intro disable`.
+
+If you prefer a simple zoom, `render-intro.sh` can make one in any size. This command replaces the watercolor intro in your installed theme:
 
 ```bash
 ./render-intro.sh heron-pointer --res 3840x2160
 ```
-
-To disable all Omarchy intros, run `omarchy theme bg intro disable`.
 
 #### Remove the extras
 
@@ -194,6 +221,6 @@ To disable all Omarchy intros, run `omarchy theme bg intro disable`.
 
 ## Credits and license
 
-Artwork: `Heron Pointer / 鐵指望鷺` (`backgrounds/01-heron-pointer.jpeg`).
+Artwork: `Heron Pointer / 鐵指望鷺` (`backgrounds/01-heron-pointer.jpeg`). Google Veo 3.1 made the motion clips for the 4K intro and loop.
 
 Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org), [Ghostty](https://ghostty.org), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch). Licensed under the [MIT License](LICENSE).
